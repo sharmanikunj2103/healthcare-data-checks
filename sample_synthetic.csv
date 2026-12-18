@@ -1,0 +1,3 @@
+patient_id,code,event_date,loaded_date
+SYN001,EXAMPLE_A,2026-01-01,2026-01-02
+SYN002,EXAMPLE_B,2026-01-01,2026-01-02
