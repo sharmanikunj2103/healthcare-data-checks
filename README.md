@@ -20,12 +20,25 @@ Try the bad synthetic file too.
 
 python3 validate.py sample_synthetic_bad.csv
 
+It also reads a synthetic FHIR-like JSON Bundle.
+
+python3 validate.py sample_synthetic_bundle.json
+python3 validate.py sample_synthetic_bundle_bad.json
+
 ## Checks
 
 I check for a duplicate patient ID, a missing patient ID, and a missing code.
 I check for a load date before the event date.
 I check for a bad date, a missing date, a missing column, and empty input.
 This first version expects one row per patient. A patient who appears twice is flagged.
+
+For a FHIR-like Bundle I check the Bundle shape and empty bundles.
+I check Patient IDs are present and unique.
+I check birthDate is a real date, is not in the future, and gives an age of at most 120 years.
+I check each Observation has a code.
+I check each Observation subject points to a Patient in the same Bundle.
+I check the Observation date parses and is not before that Patient birthDate.
+This is a small synthetic check. It is not a full FHIR validator.
 
 ## Tests
 
@@ -44,4 +57,4 @@ If this tool helps your team, I want to hear what check you need next.
 
 ## Next
 
-I plan FHIR bundle input, a dbt test pack, and plain KPI definitions.
+I plan a dbt test pack and plain KPI definitions next. FHIR-like Bundle input is in.

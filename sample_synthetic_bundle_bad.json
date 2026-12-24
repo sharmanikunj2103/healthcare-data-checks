@@ -1,0 +1,12 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {"resource": {"resourceType": "Patient", "id": "SYN001", "birthDate": "1890-01-01"}},
+    {"resource": {"resourceType": "Patient", "id": "SYN001", "birthDate": "2999-01-01"}},
+    {"resource": {"resourceType": "Observation", "id": "OBS001",
+      "code": {"coding": []},
+      "subject": {"reference": "Patient/SYN999"},
+      "effectiveDateTime": "not-a-date"}}
+  ]
+}

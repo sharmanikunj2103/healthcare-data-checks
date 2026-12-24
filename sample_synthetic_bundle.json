@@ -1,0 +1,12 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {"resource": {"resourceType": "Patient", "id": "SYN001", "birthDate": "1980-01-01"}},
+    {"resource": {"resourceType": "Patient", "id": "SYN002", "birthDate": "1990-06-15"}},
+    {"resource": {"resourceType": "Observation", "id": "OBS001",
+      "code": {"coding": [{"system": "http://example.org/synthetic", "code": "EXAMPLE_A"}]},
+      "subject": {"reference": "Patient/SYN001"},
+      "effectiveDateTime": "2026-01-01T09:00:00Z"}}
+  ]
+}
